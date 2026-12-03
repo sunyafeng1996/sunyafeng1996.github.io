@@ -1,29 +1,33 @@
 ---
 layout: default
-title: 孙亚峰的主页
+title: 孙亚峰的个人主页
 ---
 
 ## 自述
 
 <img class="profile-picture" src="personal_photo.png">
 
-我目前就读于吉林大学，作为人工智能领域的新手和科研小白，我正在努力提升自己。如果您和我的研究兴趣重合，欢迎与我交流！
+我目前就职于临沂大学，硕博期间，围绕研究兴趣，发表学术论文20余篇，其中以核心作者发表的论文11篇。
 
-## 研究兴趣
+## 方向
 
-- 深度学习
-- 推理优化
-- 计算智能
+- 模型压缩
+压缩深度学习模型，使其易于部署至资源受限设备
+- 进化算法
+设计问题驱动的群智能优化算法，使其快速、精准执行优化
+- 边缘智能
+设计任务卸载策略，使深度学习模型在云边端、边端架构中高效推理
 
-## 教育经历
-
-- 2022.09 - now: 吉林大学计算机科学与技术学院, 博士研究生在读
+## 经历
+- now: 临沂大学信息科学与工程学院, 讲师
+- 2022.09 - 2026.03: 吉林大学计算机科学与技术学院, 博士研究生在读
 - 2019.05 - 2022.06: 江西理工大学，硕士
 - 2015.09 - 2019.06: 聊城大学，学士
 
 ## 近期成果
 
-1. Yafeng Sun et al. DDEP: Evolutionary Pruning using Distilled Dataset[J]. Information Sciences, 2024: 120048. <a href="https://www.sciencedirect.com/science/article/pii/S0020025523016341" target="_blank">[paper]</a>
-2. Yafeng Sun et al. DC-SHADE-IF: An infeasible–feasible regions constrained optimization approach with diversity controller[J]. Expert Systems with Applications, 2023, 224: 119999. <a href="https://www.sciencedirect.com/science/article/pii/S0957417423005018" target="_blank">[paper]</a>
+1. Vertical-Horizontal Diversity Enhancement for Compressing Models with Extremely Few Samples.Expert Systems with Applications. (计算机科学大类1区Top, 一作)
+2. Concept Mask-Aware Pruning and Augmentation for Few Sample Model Compression. Neural
+Networks. (计算机科学大类2区Top, CCF B 期刊, 一作)
 
  
